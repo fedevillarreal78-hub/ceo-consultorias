@@ -1,25 +1,25 @@
 {
-  "fecha": "2026-12-01 04:29",
+  "fecha": "2026-12-03 21:08",
   "version_motor": "2.0",
   "tavily_activo": true,
   "ungm_token_configurado": false,
   "lookback_days": 21,
-  "total_bruto": 87,
+  "total_bruto": 99,
   "nuevas_pipeline": 0,
-  "nuevas_revision": 0,
-  "duplicadas": 6,
-  "rechazadas": 81,
-  "ocurrencias_motivos_rechazo": 270,
+  "nuevas_revision": 3,
+  "duplicadas": 5,
+  "rechazadas": 91,
+  "ocurrencias_motivos_rechazo": 284,
   "total_csv": 2,
-  "total_revision_pendiente": 8,
+  "total_revision_pendiente": 11,
   "por_fuente": {
     "UNDP": {
-      "brutas": 44,
-      "segundos": 2.72
+      "brutas": 45,
+      "segundos": 2.19
     },
     "World Bank": {
-      "brutas": 29,
-      "segundos": 4.69
+      "brutas": 32,
+      "segundos": 2.23
     },
     "ReliefWeb": {
       "brutas": 0,
@@ -27,30 +27,37 @@
     },
     "FAO": {
       "brutas": 2,
-      "segundos": 0.73
+      "segundos": 0.85
     },
     "Tavily": {
-      "brutas": 12,
-      "segundos": 261.41
+      "brutas": 20,
+      "segundos": 233.7
     }
   },
   "errores_fuente": {},
   "motivos_rechazo": {
-    "Sin contexto agroalimentario suficiente": 69,
+    "Sin contexto agroalimentario suficiente": 73,
     "Sin coincidencia clara con las líneas de servicio de Grupo CEO": 52,
-    "Alineación estratégica baja con la oferta de Grupo CEO": 53,
-    "Señal contractual débil": 4,
-    "No se identifica con claridad un producto de consultoría": 12,
-    "No se confirmó una convocatoria o contratación": 12,
-    "Plazo de postulación muy corto": 22,
-    "Alineación concentrada en: Diseño y gestión de proyectos": 1,
+    "Alineación estratégica baja con la oferta de Grupo CEO": 56,
+    "Señal contractual débil": 5,
+    "No se identifica con claridad un producto de consultoría": 14,
+    "No se confirmó una convocatoria o contratación": 13,
+    "Plazo de postulación muy corto": 10,
+    "Alineación concentrada en: Diseño y gestión de proyectos": 3,
     "País o alcance geográfico sin confirmar": 2,
-    "Fecha límite vencida": 20,
-    "Fecha límite no verificada": 7,
-    "Fuente exploratoria: requiere revisión humana": 7,
-    "Referencia oficial no identificada": 5,
+    "Fecha límite vencida": 22,
+    "Fecha límite no verificada": 8,
+    "Fuente exploratoria: requiere revisión humana": 8,
+    "Referencia oficial no identificada": 6,
     "URL editorial/no contractual: /news/": 3,
-    "URL editorial/no contractual: /blog/": 1
+    "URL editorial/no contractual: /blog/": 1,
+    "Alineación concentrada en: Mercados, comercio e inversiones": 1,
+    "URL editorial/no contractual: /events/": 1,
+    "Alineación concentrada en: Políticas y estrategia institucional": 1,
+    "URL editorial/no contractual: openknowledge.fao.org": 2,
+    "Contenido excluido: procurement plan": 1,
+    "Contenido excluido: curriculum vitae": 1,
+    "URL editorial/no contractual: cgspace.cgiar.org/bitstreams/": 1
   },
   "creditos_tavily_estimados": 88
 }

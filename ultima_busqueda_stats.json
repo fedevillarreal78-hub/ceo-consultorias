@@ -1,25 +1,25 @@
 {
-  "fecha": "2026-12-15 11:13",
+  "fecha": "2026-12-17 18:55",
   "version_motor": "2.0",
   "tavily_activo": true,
   "ungm_token_configurado": false,
   "lookback_days": 21,
-  "total_bruto": 88,
+  "total_bruto": 76,
   "nuevas_pipeline": 0,
-  "nuevas_revision": 2,
-  "duplicadas": 8,
-  "rechazadas": 78,
-  "ocurrencias_motivos_rechazo": 247,
+  "nuevas_revision": 6,
+  "duplicadas": 9,
+  "rechazadas": 61,
+  "ocurrencias_motivos_rechazo": 207,
   "total_csv": 2,
-  "total_revision_pendiente": 17,
+  "total_revision_pendiente": 23,
   "por_fuente": {
     "UNDP": {
-      "brutas": 28,
-      "segundos": 2.76
+      "brutas": 20,
+      "segundos": 2.71
     },
     "World Bank": {
-      "brutas": 21,
-      "segundos": 4.11
+      "brutas": 22,
+      "segundos": 4.44
     },
     "ReliefWeb": {
       "brutas": 0,
@@ -27,38 +27,34 @@
     },
     "FAO": {
       "brutas": 2,
-      "segundos": 0.94
+      "segundos": 1.53
     },
     "Tavily": {
-      "brutas": 37,
-      "segundos": 247.08
+      "brutas": 32,
+      "segundos": 209.96
     }
   },
   "errores_fuente": {},
   "motivos_rechazo": {
-    "Sin contexto agroalimentario suficiente": 47,
-    "No se confirmó una convocatoria o contratación": 18,
-    "Sin coincidencia clara con las líneas de servicio de Grupo CEO": 35,
+    "Sin contexto agroalimentario suficiente": 34,
+    "Sin coincidencia clara con las líneas de servicio de Grupo CEO": 32,
+    "Alineación estratégica baja con la oferta de Grupo CEO": 36,
+    "No se confirmó una convocatoria o contratación": 21,
     "No se identifica con claridad un producto de consultoría": 8,
-    "Alineación estratégica baja con la oferta de Grupo CEO": 46,
     "Alineación concentrada en: Diseño y gestión de proyectos": 2,
-    "Plazo de postulación muy corto": 24,
-    "Señal contractual débil": 3,
+    "Plazo de postulación muy corto": 11,
     "País o alcance geográfico sin confirmar": 2,
-    "Alineación concentrada en: Mercados, comercio e inversiones": 1,
-    "Alineación concentrada en: Bioeconomía, CTI e innovación": 9,
-    "Fecha límite vencida": 13,
-    "URL editorial/no contractual: /news/": 5,
-    "Contenido excluido: webinar": 1,
-    "Contenido excluido: newsletter": 2,
-    "Fecha límite no verificada": 9,
-    "Fuente exploratoria: requiere revisión humana": 9,
-    "URL editorial/no contractual: /events/": 3,
-    "URL editorial/no contractual: /publications/": 1,
-    "URL editorial/no contractual: openknowledge.fao.org": 1,
-    "Contenido excluido: driver": 1,
-    "Referencia oficial no identificada": 6,
-    "Contenido excluido: informe anual": 1
+    "Alineación concentrada en: Mercados, comercio e inversiones": 2,
+    "Fecha límite vencida": 10,
+    "URL editorial/no contractual: /news/": 3,
+    "Fecha límite no verificada": 13,
+    "Fuente exploratoria: requiere revisión humana": 13,
+    "Referencia oficial no identificada": 12,
+    "Contenido excluido: driver": 2,
+    "Contenido excluido: annual report": 1,
+    "Alineación concentrada en: Bioeconomía, CTI e innovación": 3,
+    "Contenido excluido: informe anual": 1,
+    "URL editorial/no contractual: /events/": 1
   },
   "creditos_tavily_estimados": 88
 }

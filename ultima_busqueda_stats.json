@@ -1,25 +1,25 @@
 {
-  "fecha": "2026-12-21 22:00",
+  "fecha": "2026-12-24 19:53",
   "version_motor": "2.0",
   "tavily_activo": true,
   "ungm_token_configurado": false,
   "lookback_days": 21,
-  "total_bruto": 76,
+  "total_bruto": 74,
   "nuevas_pipeline": 0,
   "nuevas_revision": 0,
   "duplicadas": 14,
-  "rechazadas": 62,
-  "ocurrencias_motivos_rechazo": 203,
+  "rechazadas": 60,
+  "ocurrencias_motivos_rechazo": 184,
   "total_csv": 2,
   "total_revision_pendiente": 23,
   "por_fuente": {
     "UNDP": {
-      "brutas": 17,
-      "segundos": 2.54
+      "brutas": 21,
+      "segundos": 1.81
     },
     "World Bank": {
-      "brutas": 20,
-      "segundos": 4.48
+      "brutas": 14,
+      "segundos": 4.5
     },
     "ReliefWeb": {
       "brutas": 0,
@@ -27,40 +27,40 @@
     },
     "FAO": {
       "brutas": 2,
-      "segundos": 0.94
+      "segundos": 1.77
     },
     "Tavily": {
       "brutas": 37,
-      "segundos": 218.18
+      "segundos": 152.33
     }
   },
   "errores_fuente": {},
   "motivos_rechazo": {
-    "Sin contexto agroalimentario suficiente": 31,
-    "No se confirmó una convocatoria o contratación": 19,
+    "Sin contexto agroalimentario suficiente": 29,
     "Sin coincidencia clara con las líneas de servicio de Grupo CEO": 25,
-    "No se identifica con claridad un producto de consultoría": 12,
-    "Alineación estratégica baja con la oferta de Grupo CEO": 32,
+    "Alineación estratégica baja con la oferta de Grupo CEO": 30,
+    "Fuera del foco ALC/global: SAINT KITTS AND NEVIS": 2,
+    "Alineación concentrada en: Bioeconomía, CTI e innovación": 3,
+    "No se confirmó una convocatoria o contratación": 19,
+    "No se identifica con claridad un producto de consultoría": 10,
+    "Fuera del foco ALC/global: UNITED STATES OF AMERICA": 1,
     "Señal contractual débil": 1,
-    "Fuera del foco ALC/global: SAINT KITTS AND NEVIS": 1,
-    "Alineación concentrada en: Bioeconomía, CTI e innovación": 2,
-    "Plazo de postulación muy corto": 8,
     "Alineación concentrada en: Diseño y gestión de proyectos": 1,
+    "Plazo de postulación muy corto": 4,
     "País o alcance geográfico sin confirmar": 4,
-    "Alineación concentrada en: Mercados, comercio e inversiones": 2,
-    "Fecha límite vencida": 6,
-    "Fecha límite no verificada": 14,
-    "Fuente exploratoria: requiere revisión humana": 14,
-    "Referencia oficial no identificada": 13,
+    "Alineación concentrada en: Mercados, comercio e inversiones": 1,
+    "Fecha límite vencida": 5,
+    "Fecha límite no verificada": 11,
+    "Fuente exploratoria: requiere revisión humana": 11,
+    "Referencia oficial no identificada": 10,
     "URL editorial/no contractual: /blog/": 1,
-    "URL editorial/no contractual: /news/": 6,
+    "URL editorial/no contractual: /news/": 7,
+    "URL editorial/no contractual: openknowledge.fao.org": 3,
     "Contenido excluido: phd": 1,
-    "URL editorial/no contractual: /events/": 2,
-    "URL editorial/no contractual: /publications/": 1,
-    "Alineación concentrada en: Políticas y estrategia institucional": 2,
     "Contenido excluido: driver": 2,
-    "URL editorial/no contractual: openknowledge.fao.org": 1,
-    "Contenido excluido: informe anual": 2
+    "Alineación concentrada en: Políticas y estrategia institucional": 1,
+    "URL editorial/no contractual: cgspace.cgiar.org/bitstreams/": 1,
+    "URL editorial/no contractual: /events/": 1
   },
   "creditos_tavily_estimados": 88
 }
